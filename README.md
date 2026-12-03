@@ -6,7 +6,7 @@ I build the data layer a sales team runs on.
 
 Before that, I worked on the business side: I headed a mechanic loyalty programme that grew from **3k to 8k monthly active mechanics**, sat on Greaves Retail's strategy team, lifted category margins at Ebo Mart, launched supermarkets in **7 cities** and worked in a group CEO's office.
 
-**[→ See the portfolio](https://nikhilveerwani.github.io/)** · [LinkedIn](https://www.linkedin.com/in/nikhil-veerwani) · [Resume (PDF)](https://nikhilveerwani.github.io/Nikhil_Veerwani_Resume.pdf)
+**[→ See the portfolio](https://nikhilveerwani.github.io/)** · [LinkedIn](https://www.linkedin.com/in/nikhil-veerwani) · [Resume (on request)](https://nikhilveerwani.github.io/#resume-request)
 
 📧 nikhilveerwani1993@gmail.com · 📞 +91 77371 42050
 
